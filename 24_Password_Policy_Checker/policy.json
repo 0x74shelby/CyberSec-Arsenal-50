@@ -1,0 +1,10 @@
+{
+  "min_length": 12,
+  "max_length": 64,
+  "require": {"uppercase": 1, "lowercase": 1, "digit": 1, "special": 1},
+  "disallow_username": true,
+  "banned_words": ["password", "welcome", "company", "admin", "qwerty", "letmein"],
+  "max_repeat": 2,
+  "history_count": 5,
+  "max_age_days": 90
+}

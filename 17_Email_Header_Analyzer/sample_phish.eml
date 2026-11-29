@@ -1,0 +1,21 @@
+Return-Path: <bounce@mailer-xyz.top>
+Received: from mail.receiver.example (mail.receiver.example [192.0.2.10])
+	by mx.receiver.example with ESMTPS id abc123 for <student@receiver.example>;
+	Tue, 25 Nov 2026 09:15:02 +0000
+Received: from unknown (HELO vps-4432) ([198.51.100.77])
+	by mail.receiver.example with SMTP id xyz789;
+	Tue, 25 Nov 2026 09:15:00 +0000
+Authentication-Results: mx.receiver.example;
+	spf=fail (sender IP is 198.51.100.77) smtp.mailfrom=mailer-xyz.top;
+	dkim=none; dmarc=fail header.from=paypal.com
+From: "PayPal Security" <service@paypal.com>
+Reply-To: <support-team@secure-help.xyz>
+To: <student@receiver.example>
+Subject: URGENT: Your account will be suspended - verify now
+Date: Tue, 25 Nov 2026 09:14:55 +0000
+Message-ID: <20261125091455.4432@vps-4432.mailer-xyz.top>
+X-Mailer: PHPMailer 5.2.0
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Dear customer, click http://paypal-verify.secure-help.xyz to keep your account.

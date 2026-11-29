@@ -1,0 +1,9 @@
+PyJWT
+bcrypt
+cryptography
+dnspython
+flask
+pyotp
+qrcode[pil]
+requests
+scapy

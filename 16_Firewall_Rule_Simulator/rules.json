@@ -1,0 +1,11 @@
+{
+  "default": "deny",
+  "rules": [
+    {"action": "deny",  "proto": "any", "src": "203.0.113.0/24", "comment": "blocklisted attacker range"},
+    {"action": "allow", "proto": "tcp", "src": "10.0.0.0/8", "dst": "10.0.0.5", "dport": 22, "comment": "SSH from internal LAN only"},
+    {"action": "allow", "proto": "tcp", "dst": "10.0.0.10", "dport": "80,443", "comment": "public web server"},
+    {"action": "allow", "proto": "udp", "dst": "10.0.0.53", "dport": 53, "comment": "DNS server"},
+    {"action": "deny",  "proto": "tcp", "dport": "3306", "comment": "never expose MySQL"},
+    {"action": "allow", "proto": "tcp", "src": "10.0.0.0/8", "dport": "8000-8100", "comment": "internal dev apps"}
+  ]
+}

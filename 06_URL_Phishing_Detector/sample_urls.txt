@@ -1,0 +1,7 @@
+https://www.google.com
+http://paypal-login-verify.secure-account.xyz/update
+http://192.168.10.5/bank/login.php
+https://bit.ly/3abcXYZ
+http://www.amazon.com@evil.example.tk/signin
+https://github.com/login
+http://xn--pple-43d.com/verify

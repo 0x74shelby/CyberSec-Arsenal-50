@@ -1,0 +1,7 @@
+[
+  {"user": "alice", "password": "Alice@2026", "age_days": 10},
+  {"user": "bob", "password": "Tr0ub4dor&Horse!", "age_days": 30},
+  {"user": "carol", "password": "Welcome123!!!", "age_days": 200},
+  {"user": "dave", "password": "Blue-Sky-Rain-42", "age_days": 120},
+  {"user": "eve", "password": "aaaaBBBB1111!!", "age_days": 5}
+]

@@ -1,0 +1,322 @@
+[
+ {
+  "type": "domain",
+  "value": "c2-node0.example.net",
+  "threat": "cryptominer",
+  "tags": "doc,macro",
+  "first_seen": "2026-11-23",
+  "source": "Offline sample"
+ },
+ {
+  "type": "url",
+  "value": "http://malicious-1.example.xyz/payload.exe",
+  "threat": "cryptominer",
+  "tags": "exe",
+  "first_seen": "2026-11-06",
+  "source": "Offline sample"
+ },
+ {
+  "type": "url",
+  "value": "http://malicious-2.example.xyz/bins/mozi.m",
+  "threat": "phishing",
+  "tags": "js",
+  "first_seen": "2026-11-18",
+  "source": "Offline sample"
+ },
+ {
+  "type": "url",
+  "value": "http://malicious-3.example.ru/payload.exe",
+  "threat": "malware_download",
+  "tags": "elf,mirai",
+  "first_seen": "2026-11-14",
+  "source": "Offline sample"
+ },
+ {
+  "type": "domain",
+  "value": "c2-node4.example.net",
+  "threat": "phishing",
+  "tags": "js",
+  "first_seen": "2026-11-06",
+  "source": "Offline sample"
+ },
+ {
+  "type": "url",
+  "value": "http://malicious-5.example.top/invoice.zip",
+  "threat": "ransomware",
+  "tags": "js",
+  "first_seen": "2026-11-05",
+  "source": "Offline sample"
+ },
+ {
+  "type": "ip",
+  "value": "203.0.113.16",
+  "threat": "malware_download",
+  "tags": "exe",
+  "first_seen": "2026-11-07",
+  "source": "Offline sample"
+ },
+ {
+  "type": "ip",
+  "value": "198.51.100.17",
+  "threat": "phishing",
+  "tags": "elf,mirai",
+  "first_seen": "2026-11-10",
+  "source": "Offline sample"
+ },
+ {
+  "type": "domain",
+  "value": "c2-node8.example.net",
+  "threat": "phishing",
+  "tags": "zip",
+  "first_seen": "2026-11-22",
+  "source": "Offline sample"
+ },
+ {
+  "type": "ip",
+  "value": "198.51.100.19",
+  "threat": "phishing",
+  "tags": "elf,mirai",
+  "first_seen": "2026-11-13",
+  "source": "Offline sample"
+ },
+ {
+  "type": "domain",
+  "value": "c2-node10.example.net",
+  "threat": "malware_download",
+  "tags": "doc,macro",
+  "first_seen": "2026-11-14",
+  "source": "Offline sample"
+ },
+ {
+  "type": "ip",
+  "value": "198.51.100.21",
+  "threat": "phishing",
+  "tags": "doc,macro",
+  "first_seen": "2026-11-03",
+  "source": "Offline sample"
+ },
+ {
+  "type": "domain",
+  "value": "c2-node12.example.net",
+  "threat": "botnet_c2 (Emotet)",
+  "tags": "zip",
+  "first_seen": "2026-11-19",
+  "source": "Offline sample"
+ },
+ {
+  "type": "url",
+  "value": "http://malicious-13.example.ru/invoice.zip",
+  "threat": "cryptominer",
+  "tags": "doc,macro",
+  "first_seen": "2026-11-03",
+  "source": "Offline sample"
+ },
+ {
+  "type": "domain",
+  "value": "c2-node14.example.net",
+  "threat": "botnet_c2 (Emotet)",
+  "tags": "doc,macro",
+  "first_seen": "2026-11-16",
+  "source": "Offline sample"
+ },
+ {
+  "type": "domain",
+  "value": "c2-node15.example.net",
+  "threat": "phishing",
+  "tags": "js",
+  "first_seen": "2026-11-16",
+  "source": "Offline sample"
+ },
+ {
+  "type": "ip",
+  "value": "203.0.113.26",
+  "threat": "malware_download",
+  "tags": "doc,macro",
+  "first_seen": "2026-11-01",
+  "source": "Offline sample"
+ },
+ {
+  "type": "domain",
+  "value": "c2-node17.example.net",
+  "threat": "botnet_c2 (QakBot)",
+  "tags": "exe",
+  "first_seen": "2026-11-18",
+  "source": "Offline sample"
+ },
+ {
+  "type": "hash",
+  "value": "59002f3cef558c1bcd0f159e5e845212bf20f8639d760e07d2bfac162d47fdf7",
+  "threat": "botnet_c2 (QakBot)",
+  "tags": "doc,macro",
+  "first_seen": "2026-11-16",
+  "source": "Offline sample"
+ },
+ {
+  "type": "domain",
+  "value": "c2-node19.example.net",
+  "threat": "botnet_c2 (Emotet)",
+  "tags": "js",
+  "first_seen": "2026-11-13",
+  "source": "Offline sample"
+ },
+ {
+  "type": "ip",
+  "value": "203.0.113.30",
+  "threat": "malware_download",
+  "tags": "js",
+  "first_seen": "2026-11-18",
+  "source": "Offline sample"
+ },
+ {
+  "type": "ip",
+  "value": "198.51.100.31",
+  "threat": "cryptominer",
+  "tags": "js",
+  "first_seen": "2026-11-11",
+  "source": "Offline sample"
+ },
+ {
+  "type": "ip",
+  "value": "203.0.113.32",
+  "threat": "malware_download",
+  "tags": "js",
+  "first_seen": "2026-11-09",
+  "source": "Offline sample"
+ },
+ {
+  "type": "domain",
+  "value": "c2-node23.example.net",
+  "threat": "malware_download",
+  "tags": "doc,macro",
+  "first_seen": "2026-11-23",
+  "source": "Offline sample"
+ },
+ {
+  "type": "url",
+  "value": "http://malicious-24.example.xyz/bins/mozi.m",
+  "threat": "ransomware",
+  "tags": "doc,macro",
+  "first_seen": "2026-11-16",
+  "source": "Offline sample"
+ },
+ {
+  "type": "domain",
+  "value": "c2-node25.example.net",
+  "threat": "cryptominer",
+  "tags": "doc,macro",
+  "first_seen": "2026-11-11",
+  "source": "Offline sample"
+ },
+ {
+  "type": "ip",
+  "value": "203.0.113.36",
+  "threat": "ransomware",
+  "tags": "exe",
+  "first_seen": "2026-11-16",
+  "source": "Offline sample"
+ },
+ {
+  "type": "domain",
+  "value": "c2-node27.example.net",
+  "threat": "botnet_c2 (Emotet)",
+  "tags": "doc,macro",
+  "first_seen": "2026-11-15",
+  "source": "Offline sample"
+ },
+ {
+  "type": "domain",
+  "value": "c2-node28.example.net",
+  "threat": "ransomware",
+  "tags": "doc,macro",
+  "first_seen": "2026-11-12",
+  "source": "Offline sample"
+ },
+ {
+  "type": "domain",
+  "value": "c2-node29.example.net",
+  "threat": "cryptominer",
+  "tags": "doc,macro",
+  "first_seen": "2026-11-24",
+  "source": "Offline sample"
+ },
+ {
+  "type": "hash",
+  "value": "5ddbff882de7bbb2c9a69cab027a3aa07302523076993e06461d5091859fd6da",
+  "threat": "botnet_c2 (Emotet)",
+  "tags": "js",
+  "first_seen": "2026-11-05",
+  "source": "Offline sample"
+ },
+ {
+  "type": "ip",
+  "value": "198.51.100.41",
+  "threat": "ransomware",
+  "tags": "js",
+  "first_seen": "2026-11-19",
+  "source": "Offline sample"
+ },
+ {
+  "type": "hash",
+  "value": "ff95e01992ae6634f6fe94f765f7471974cd084ec342f497a9b1c4854875b904",
+  "threat": "botnet_c2 (QakBot)",
+  "tags": "exe",
+  "first_seen": "2026-11-22",
+  "source": "Offline sample"
+ },
+ {
+  "type": "ip",
+  "value": "198.51.100.43",
+  "threat": "malware_download",
+  "tags": "js",
+  "first_seen": "2026-11-14",
+  "source": "Offline sample"
+ },
+ {
+  "type": "hash",
+  "value": "dd7abe7c40c9a742bef8680b411f56167119d1efb722c138ab4916901a75ae24",
+  "threat": "ransomware",
+  "tags": "zip",
+  "first_seen": "2026-11-10",
+  "source": "Offline sample"
+ },
+ {
+  "type": "ip",
+  "value": "198.51.100.45",
+  "threat": "botnet_c2 (Emotet)",
+  "tags": "exe",
+  "first_seen": "2026-11-18",
+  "source": "Offline sample"
+ },
+ {
+  "type": "ip",
+  "value": "203.0.113.46",
+  "threat": "botnet_c2 (Emotet)",
+  "tags": "doc,macro",
+  "first_seen": "2026-11-17",
+  "source": "Offline sample"
+ },
+ {
+  "type": "ip",
+  "value": "198.51.100.47",
+  "threat": "phishing",
+  "tags": "doc,macro",
+  "first_seen": "2026-11-15",
+  "source": "Offline sample"
+ },
+ {
+  "type": "hash",
+  "value": "2ba1a1193e75c0b02fa31fad295359562dac6d899b61030e7c07e96712256e24",
+  "threat": "botnet_c2 (Emotet)",
+  "tags": "elf,mirai",
+  "first_seen": "2026-11-10",
+  "source": "Offline sample"
+ },
+ {
+  "type": "ip",
+  "value": "198.51.100.49",
+  "threat": "malware_download",
+  "tags": "js",
+  "first_seen": "2026-11-02",
+  "source": "Offline sample"
+ }
+]
