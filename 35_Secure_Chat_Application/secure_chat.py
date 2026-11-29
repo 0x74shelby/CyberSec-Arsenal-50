@@ -38,20 +38,25 @@ def server(verbose=True, ready=None):
         try:
             for msg in lines(c):
                 if msg["type"] == "hello":
-                    name = msg["name"]
                     with lock:
+                        if name is not None or msg["name"] in clients:
+                            send_json(c, {"type": "error", "text": f"name '{msg['name']}' is already in use"}); break
+                        name = msg["name"]
                         for other, (oc, opub) in clients.items():
                             send_json(oc, {"type": "peer", "name": name, "pub": msg["pub"]})
                             send_json(c, {"type": "peer", "name": other, "pub": opub})
                         clients[name] = (c, msg["pub"])
                 elif msg["type"] == "msg":
+                    if name is None or msg.get("from") != name: continue
                     if verbose: print(f"[server] relaying {msg['from']} -> {msg['to']}: ct={msg['ct'][:32]}...")
                     with lock:
                         if msg["to"] in clients: send_json(clients[msg["to"]][0], msg)
         except (OSError, ValueError):
             pass
         finally:
-            with lock: clients.pop(name, None)
+            with lock:
+                if name is not None and clients.get(name, (None,))[0] is c: clients.pop(name)
+            c.close()
     while True:
         c, _ = ls.accept(); threading.Thread(target=handle, args=(c,), daemon=True).start()
 
@@ -61,13 +66,17 @@ class Client:
         self.name, self.on_message = name, on_message
         self.priv = X25519PrivateKey.generate()
         self.pub = self.priv.public_key().public_bytes(serialization.Encoding.Raw, serialization.PublicFormat.Raw)
-        self.peers = {}
+        self.peers, self.known_keys = {}, {}
         self.sock = socket.create_connection((HOST, PORT))
         send_json(self.sock, {"type": "hello", "name": name, "pub": base64.b64encode(self.pub).decode()})
         threading.Thread(target=self.listen, daemon=True).start()
 
     def add_peer(self, name, pub_b64):
         peer_pub = base64.b64decode(pub_b64)
+        if name in self.known_keys and self.known_keys[name] != peer_pub:
+            self.on_message(f"[{self.name}] WARNING: key for {name} changed - possible impersonation, new key rejected")
+            return
+        self.known_keys[name] = peer_pub
         shared = self.priv.exchange(X25519PublicKey.from_public_bytes(peer_pub))
         a, b = sorted([self.pub, peer_pub])
         key = HKDF(hashes.SHA256(), 32, salt=a + b, info=b"secure-chat-v1").derive(shared)
@@ -79,6 +88,7 @@ class Client:
         try:
             for m in lines(self.sock):
                 if m["type"] == "peer": self.add_peer(m["name"], m["pub"])
+                elif m["type"] == "error": self.on_message(f"[{self.name}] server: {m['text']}")
                 elif m["type"] == "msg":
                     raw = base64.b64decode(m["ct"]); aad = f"{m['from']}>{m['to']}".encode()
                     pt = self.peers[m["from"]].decrypt(raw[:12], raw[12:], aad).decode()
